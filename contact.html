@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Yantrixa — Reach out for software development, hardware/robotics builds, partnerships, or platform inquiries.">
+    <meta name="theme-color" content="#0b0c10">
+    <title>Contact — Yantrixa</title>
+
+    <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <img src="assets/logo.jpg" alt="Yantrixa">
+                <span class="nav-brand-name">Yantrixa</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About &amp; Team</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html">Products &amp; Games</a></li>
+                <li><a href="contact.html" class="nav-cta active">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <header class="page-header tech-backdrop">
+            <div class="container">
+                <span class="mono-label">05 / Contact</span>
+                <h1 class="heading-xl">Start a Conversation.</h1>
+                <p class="lead-text">
+                    Looking for a website, custom software, robotics prototype, or partnership? Send us a message or join our WhatsApp community directly.
+                </p>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-panel">
+                        <h2 class="heading-md">Direct Channels</h2>
+                        <p class="muted-text" style="margin-top: 8px;">
+                            We are open to client projects, technical collaborations, and startup partnerships.
+                        </p>
+
+                        <div class="contact-list">
+                            <div class="contact-row">
+                                <span class="contact-row-label">Email</span>
+                                <a href="mailto:yantrixatech@gmail.com">yantrixatech@gmail.com</a>
+                            </div>
+                            <div class="contact-row">
+                                <span class="contact-row-label">WhatsApp Community</span>
+                                <a href="https://chat.whatsapp.com/B5cTAt5UG2fD1Rj2gm99oQ?s=cl&p=a&mlu=4" target="_blank" rel="noopener noreferrer">Join Yantrixa WhatsApp Group ↗</a>
+                            </div>
+                            <div class="contact-row">
+                                <span class="contact-row-label">Location</span>
+                                <span>Alappuzha, Kerala, India</span>
+                            </div>
+                            <div class="contact-row">
+                                <span class="contact-row-label">Website</span>
+                                <a href="https://www.yantrixa.in" target="_blank" rel="noopener noreferrer">www.yantrixa.in</a>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="mailto:yantrixatech@gmail.com" class="btn btn-secondary">Email Us</a>
+                            <a href="https://chat.whatsapp.com/B5cTAt5UG2fD1Rj2gm99oQ?s=cl&p=a&mlu=4" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Join WhatsApp Group ↗</a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="ccd1f0ef-c636-4dfd-b2e5-45067c0e8cde">
+                        <input type="hidden" name="subject" value="New Service Inquiry from Yantrixa Website">
+                        <input type="hidden" name="from_name" value="Yantrixa Contact Form">
+                        <input type="checkbox" name="botcheck" style="display: none;">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" name="name" id="form-name" placeholder="Jane Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" name="email" id="form-email" placeholder="you@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-phone">Phone Number (optional)</label>
+                            <input type="text" name="phone" id="form-phone" placeholder="+91 ...">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-service">Topic / Service</label>
+                            <select name="service" id="form-service" required>
+                                <option value="" disabled selected>Select an option</option>
+                                <option value="Website Building">Website Building</option>
+                                <option value="Robotics">Robotics</option>
+                                <option value="Drones">Drones</option>
+                                <option value="Business Analytic Tools">Business Analytic Tools</option>
+                                <option value="Computer Coding Tools">Computer Coding Tools</option>
+                                <option value="AI Search Engines">AI Search Engines</option>
+                                <option value="3D Racing Simulator / Game Dev">3D Racing Simulator / Game Dev</option>
+                                <option value="CodCraft Platform">CodCraft Platform</option>
+                                <option value="General Inquiry">General Inquiry</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-message">Project Details</label>
+                            <textarea name="message" id="form-message" placeholder="Tell us what you are looking to build..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" id="submit-btn" style="width: 100%;">Send Message →</button>
+                        <p class="form-note">We typically respond within 24 hours.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Page Stepper -->
+    <div class="page-pager">
+        <div class="container page-pager-inner">
+            <a href="products.html" class="pager-link">
+                <span class="pager-dir">← Previous</span>
+                <span class="pager-title">04 / Products &amp; Games</span>
+            </a>
+            <a href="index.html" class="pager-link pager-link--next">
+                <span class="pager-dir">Start Over →</span>
+                <span class="pager-title">01 / Introduction</span>
+            </a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-brand">
+                        <img src="assets/logo.jpg" alt="Yantrixa">
+                        <span class="nav-brand-name">Yantrixa</span>
+                    </a>
+                    <p>Hardware and software engineering startup based in Alappuzha, Kerala.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About &amp; Team</a>
+                    <a href="services.html">Services &amp; Stack</a>
+                    <a href="products.html">Products &amp; Games</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Platforms</h4>
+                    <a href="https://sim-two-ashen.vercel.app/" target="_blank" rel="noopener noreferrer">3D F1 Simulator</a>
+                    <a href="https://veyusearch.com" target="_blank" rel="noopener noreferrer">VeyuSearch</a>
+                    <a href="https://codcraft.in" target="_blank" rel="noopener noreferrer">CodCraft</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <a href="mailto:yantrixatech@gmail.com">yantrixatech@gmail.com</a>
+                    <a href="https://chat.whatsapp.com/B5cTAt5UG2fD1Rj2gm99oQ?s=cl&p=a&mlu=4" target="_blank" rel="noopener noreferrer">WhatsApp Group</a>
+                    <a href="https://www.instagram.com/yantrixatech/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.linkedin.com/company/yantrixatech/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Yantrixa. All rights reserved.</span>
+                <span>Alappuzha, Kerala, India</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

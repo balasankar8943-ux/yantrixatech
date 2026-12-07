@@ -3,504 +3,243 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Yantrixa — Next-Generation Software & Tech Solutions. Premium website building, robotics, drones, business analytics, coding tools, and AI search engines limitlessly driving enterprise scale.">
-    <meta name="keywords" content="Yantrixa, Software Company, Website Building, Robotics, Drones, Business Analytics, Coding Tools, AI Search Engines, Tech Startup, Kerala">
+    <meta name="description" content="Yantrixa — Hardware and software engineering startup in Kerala building robotics, autonomous systems, web platforms, AI search, and 3D simulations.">
     <meta name="author" content="Yantrixa">
-    <meta name="theme-color" content="#08090d">
+    <meta name="theme-color" content="#0b0c10">
 
-    <meta property="og:title" content="Yantrixa — Engineering Intelligence">
-    <meta property="og:description" content="Next-Generation Software & AI Tech Solutions.">
+    <meta property="og:title" content="Yantrixa — Hardware & Software Engineering">
+    <meta property="og:description" content="Engineering robotics, embedded hardware, web platforms, and AI software.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/logo.jpg">
 
-    <title>Yantrixa — Next-Generation Software & Tech Solutions</title>
+    <title>Yantrixa — Hardware & Software Engineering</title>
 
-    <!-- Comprehensive Favicon Support -->
     <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
     <link rel="shortcut icon" href="assets/logo.jpg" type="image/jpeg">
     <link rel="apple-touch-icon" href="assets/logo.jpg">
-    
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <!-- Loading Screen -->
-    <div class="loader" id="loader">
-        <div class="loader-content">
-            <img src="assets/logo.jpg" alt="Yantrixa Logo" class="loader-logo">
-            <div class="loader-bar">
-                <div class="loader-fill"></div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Background Elements -->
-    <div class="grid-bg"></div>
-    <canvas id="particles-canvas"></canvas>
-
-    <!-- ============= NAVIGATION ============= -->
-    <nav class="navbar" id="navbar">
+    <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="nav-logo">
+            <a href="index.html" class="nav-brand">
                 <img src="assets/logo.jpg" alt="Yantrixa">
-                <span class="nav-logo-text">YANTRIXA</span>
+                <span class="nav-brand-name">Yantrixa</span>
             </a>
             <ul class="nav-links" id="navLinks">
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#products">Products</a></li>
-                <li><a href="#technology">Technology</a></li>
-                <li><a href="#vision">Vision</a></li>
-                <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About &amp; Team</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html">Products &amp; Games</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact</a></li>
             </ul>
-            <div class="menu-toggle" id="menuToggle">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
-    <!-- ============= HERO SECTION ============= -->
-    <section class="hero" id="hero">
-        <div class="hero-glow hero-glow-1"></div>
-        <div class="hero-glow hero-glow-2"></div>
-        <div class="hero-content">
-            <div class="hero-logo-wrapper reveal">
-                <img src="assets/logo.jpg" alt="Yantrixa Logo" class="hero-logo">
-            </div>
-            <h1 class="hero-title reveal reveal-delay-1">
-                <span class="metallic-text">YANTRIXA</span>
-            </h1>
-            <p class="hero-tagline reveal reveal-delay-2">Next-Generation Software & Tech Solutions</p>
-            <p class="hero-description reveal reveal-delay-3">
-                Empowering global enterprises with cutting-edge website building, autonomous robotics, AI search engines, and advanced business analytics.
-            </p>
-            <div class="hero-buttons reveal reveal-delay-4">
-                <a href="#services" class="btn-primary">Explore Services</a>
-                <a href="#contact" class="btn-secondary">Partner With Us</a>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <span>SCROLL</span>
-            <div class="scroll-line"></div>
-        </div>
-    </section>
+    <main>
+        <!-- Introduction / Hero -->
+        <section class="hero tech-backdrop">
+            <div class="container">
+                <div class="hero-grid">
+                    <div>
+                        <span class="mono-label">01 / Introduction</span>
+                        <h1 class="heading-xl">Hardware &amp; Software Engineering Built to Ship.</h1>
+                        <p class="lead-text" style="margin-top: 20px;">
+                            Yantrixa is an engineering-led technology startup from Alappuzha, Kerala. We design and build production web platforms, embedded robotics, UAV software, AI search systems, and interactive 3D browser simulations.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="about.html" class="btn btn-primary">Meet the Team →</a>
+                            <a href="products.html" class="btn btn-secondary">Explore Products &amp; Game</a>
+                        </div>
 
-    <!-- ============= PARTNERS SECTION ============= -->
-    <section class="partners-section">
-        <div class="partners-container">
-            <div class="partners-label reveal">
-                <span>🤝 Partnering With</span>
-            </div>
-            <h2 class="partners-title reveal reveal-delay-1">Trusted By Industry Leaders</h2>
-            <div class="partners-grid reveal reveal-delay-2">
-                <!-- Partner 1: iBees -->
-                <div class="partner-card">
-                    <div class="partner-logo-container">
-                        <img src="assets/ibees.jpg" alt="iBees Logo" class="partner-logo-img">
+                        <div class="hero-meta-strip">
+                            <div class="hero-meta-item">
+                                <span class="hero-meta-value">YIP 2026</span>
+                                <span class="hero-meta-label">Alappuzha District Winners</span>
+                            </div>
+                            <div class="hero-meta-item">
+                                <span class="hero-meta-value">Hardware + SW</span>
+                                <span class="hero-meta-label">Robotics, Drones &amp; Web</span>
+                            </div>
+                            <div class="hero-meta-item">
+                                <span class="hero-meta-value">3 Live Builds</span>
+                                <span class="hero-meta-label">F1 3D Sim · VeyuSearch · CodCraft</span>
+                            </div>
+                        </div>
                     </div>
-                    <span class="partner-name">iBees</span>
-                    <span class="partner-role">Job Consulting & Agency</span>
-                </div>
-                <!-- Partner 2: Mavenix Studio -->
-                <div class="partner-card">
-                    <div class="partner-logo-container">
-                        <img src="assets/mavenix.jpg" alt="Mavenix Studio Logo" class="partner-logo-img">
-                    </div>
-                    <span class="partner-name">Mavenix Studio</span>
-                    <span class="partner-role">Creative Media & Tech Services</span>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- ============= ABOUT SECTION ============= -->
-    <section class="section" id="about">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-text">
-                    <div class="section-label reveal">About Us</div>
-                    <h2 class="section-title reveal reveal-delay-1">Architecting the<br>Digital Frontier</h2>
-                    <p class="section-subtitle reveal reveal-delay-2">
-                        Yantrixa is a fast-growing software and IT startup founded by visionary engineering students from <strong>Sree Buddha College of Engineering (Autonomous), Alappuzha</strong>. We combine raw technical talent with enterprise-scale architectural thinking.
-                    </p>
-                    <p class="section-subtitle reveal reveal-delay-2" style="margin-top: 16px;">
-                        Led by <strong>Balasankar</strong> (Founder) alongside Co-Founders <strong>Abhiram Gangadharan</strong>, <strong>Thejus R Raj</strong>, and <strong>Karthik Raj</strong>, Yantrixa is aggressively expanding its capabilities to offer world-class digital tools, platforms, and intelligent software hardware combinations.
-                    </p>
-                    <div class="about-stats reveal reveal-delay-3">
-                        <div class="stat-card">
-                            <div class="stat-number">SaaS</div>
-                            <div class="stat-label">Enterprise Solutions</div>
+                    <div class="hero-visual-card">
+                        <div class="hero-emblem-box">
+                            <img src="assets/logo.jpg" alt="Yantrixa Emblem">
                         </div>
-                        <div class="stat-card">
-                            <div class="stat-number">AI+</div>
-                            <div class="stat-label">Machine Learning</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-number">6+</div>
-                            <div class="stat-label">Core Verticals</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-number">🚀</div>
-                            <div class="stat-label">Rapid Expansion</div>
-                        </div>
-                    </div>
-                    <!-- Key Achievement -->
-                    <div class="about-achievements reveal reveal-delay-3">
-                        <h4 class="achievements-title">🏆 Key Achievement</h4>
-                        <div class="achievement-card">
-                            <div class="achievement-icon">🏆</div>
-                            <div class="achievement-details">
-                                <h5>YIP District Winners</h5>
-                                <p>Selected as the official <strong>Alappuzha District Winners</strong> in the prestigious <strong>Young Innovators Programme (YIP 2026)</strong> organized by K-DISC, Government of Kerala.</p>
+                        <div class="hero-spec-list">
+                            <div class="hero-spec-row">
+                                <span>BASE</span>
+                                <span>Alappuzha, Kerala</span>
+                            </div>
+                            <div class="hero-spec-row">
+                                <span>ORIGIN</span>
+                                <span>SBCE (Autonomous)</span>
+                            </div>
+                            <div class="hero-spec-row">
+                                <span>DOMAIN</span>
+                                <span>www.yantrixa.in</span>
+                            </div>
+                            <div class="hero-spec-row">
+                                <span>STATUS</span>
+                                <span>Active · Open for Projects</span>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="about-visual reveal reveal-delay-2">
-                    <div class="about-image-wrapper">
-                        <img src="assets/web-dev.png" alt="Yantrixa Software Command Center">
-                        <div class="about-badge">
-                            <p>🌐 SOFTWARE + IT INNOVATION</p>
-                        </div>
-                    </div>
-                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ============= SERVICES SECTION ============= -->
-    <section class="section" id="services">
-        <div class="container">
-            <div class="section-label reveal">Our Software & Tech Services</div>
-            <h2 class="section-title reveal reveal-delay-1">Enterprise Solutions<br>That Scale</h2>
-            <p class="section-subtitle reveal reveal-delay-2">
-                We deliver a comprehensive suite of digital and autonomous products designed to elevate your business operations and digital footprint.
-            </p>
-            <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-                
-                <!-- Service 1: Website Building -->
-                <div class="service-card reveal reveal-delay-1">
-                    <div class="service-content" style="padding-top: 2rem;">
-                        <div class="service-icon">💻</div>
-                        <h3>Website Building</h3>
-                        <p>
-                            Premium, ultra-fast, and responsive web applications. We build stunning portfolios, high-conversion landing pages, and complex SaaS platforms engineered for scale and speed.
-                        </p>
-                        <a href="#contact" class="btn-service">Start Building →</a>
-                    </div>
-                </div>
-
-                <!-- Service 2: Robotics -->
-                <div class="service-card reveal reveal-delay-2">
-                    <div class="service-content" style="padding-top: 2rem;">
-                        <div class="service-icon">🤖</div>
-                        <h3>Robotics</h3>
-                        <p>
-                            Intelligent software-driven robotics systems. We develop sophisticated control algorithms, embedded software, and AI interfaces for autonomous systems capable of complex operations.
-                        </p>
-                        <a href="#contact" class="btn-service">Explore Robotics →</a>
-                    </div>
-                </div>
-
-                <!-- Service 3: Drones -->
-                <div class="service-card reveal reveal-delay-3">
-                    <div class="service-content" style="padding-top: 2rem;">
-                        <div class="service-icon">🚁</div>
-                        <h3>Drones</h3>
-                        <p>
-                            Next-gen autonomous flight software. We build the digital brains for UAVs, specializing in automated mapping, swarm coordination, and real-time aerial analytics.
-                        </p>
-                        <a href="#contact" class="btn-service">Discover Drones →</a>
-                    </div>
-                </div>
-
-                <!-- Service 4: Business Analytic Tools -->
-                <div class="service-card reveal">
-                    <div class="service-content" style="padding-top: 2rem;">
-                        <div class="service-icon">📊</div>
-                        <h3>Business Analytic Tools</h3>
-                        <p>
-                            Transform your raw data into actionable intelligence. We build custom dashboards, predictive modeling tools, and automated reporting systems tailored to your enterprise.
-                        </p>
-                        <a href="#contact" class="btn-service">Optimize Business →</a>
-                    </div>
-                </div>
-
-                <!-- Service 5: Computer Coding Tools -->
-                <div class="service-card reveal">
-                    <div class="service-content" style="padding-top: 2rem;">
-                        <div class="service-icon">⚡</div>
-                        <h3>Computer Coding Tools</h3>
-                        <p>
-                            Developer-centric software tools designed to maximize productivity. We create powerful IDE extensions, automated CI/CD pipeline monitors, and proprietary code optimization engines.
-                        </p>
-                        <a href="#contact" class="btn-service">Enhance Workflows →</a>
-                    </div>
-                </div>
-
-                <!-- Service 6: AI Search Engines -->
-                <div class="service-card reveal">
-                    <div class="service-content" style="padding-top: 2rem;">
-                        <div class="service-icon">🔍</div>
-                        <h3>AI Search Engines</h3>
-                        <p>
-                            Vector-based semantic search tools powered by Large Language Models. Implement state-of-the-art conversational retrieval systems configured directly for your internal company data.
-                        </p>
-                        <a href="#contact" class="btn-service">Deploy AI Search →</a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    <!-- ============= FEATURED PRODUCTS SECTION ============= -->
-    <section class="section" id="products" style="background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);">
-        <div class="container">
-            <div class="section-label reveal" style="justify-content: center;">
-                <span>Our Products</span>
-            </div>
-            <h2 class="section-title reveal reveal-delay-1" style="text-align: center;">Featured Platforms</h2>
-            <p class="section-subtitle reveal reveal-delay-2" style="margin: 0 auto 50px; text-align: center;">
-                Flagship products built from the ground up by Yantrixa Engineering Intelligence — powering search, learning, and competitive coding at scale.
-            </p>
-            
-            <div class="products-grid">
-                <!-- Product 1: VeyuSearch -->
-                <div class="product-card reveal reveal-delay-2">
-                    <div class="product-card-glow product-glow-cyan"></div>
-                    <div class="product-badge">🌐 Search Engine</div>
-                    <div class="product-icon">🔍</div>
-                    <h3 class="product-title">VeyuSearch</h3>
-                    <p class="product-url">veyusearch.com</p>
-                    <p class="product-description">
-                        A privacy-first AI search engine powered by our proprietary intelligence model, <strong>Veyu3</strong>. More than just a search engine, Veyu3 is a highly capable multimodal assistant designed to write code, understand images, and build websites limitlessly.
-                    </p>
-                    <div class="product-features">
-                        <span class="product-tag">Veyu3 AI Model</span>
-                        <span class="product-tag">Code Generation</span>
-                        <span class="product-tag">Image Understanding</span>
-                        <span class="product-tag">Website Builder</span>
-                    </div>
-                    <a href="https://veyusearch.com" target="_blank" class="btn-product btn-product-cyan">Experience VeyuSearch →</a>
-                </div>
-
-                <!-- Product 2: CodCraft -->
-                <div class="product-card reveal reveal-delay-3">
-                    <div class="product-card-glow product-glow-purple"></div>
-                    <div class="product-badge">⚡ Coding Platform</div>
-                    <div class="product-icon">💻</div>
-                    <h3 class="product-title">CodCraft</h3>
-                    <p class="product-url">codcraft.in</p>
-                    <p class="product-description">
-                        The ultimate competitive coding platform for engineering students. Master your programming skills in C, JavaScript, and Python while practicing real interview questions from top MNCs like Google, Amazon, and more.
-                    </p>
-                    <div class="product-features">
-                        <span class="product-tag">C · JS · Python</span>
-                        <span class="product-tag">MNC Interview Prep</span>
-                        <span class="product-tag">Leaderboard</span>
-                        <span class="product-tag">Competitive Coding</span>
-                    </div>
-                    <a href="https://codcraft.in" target="_blank" class="btn-product btn-product-purple">Start Coding →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============= TECHNOLOGY SECTION ============= -->
-    <section class="section" id="technology">
-        <div class="container">
-            <div style="text-align: center; max-width: 700px; margin: 0 auto;">
-                <div class="section-label reveal" style="justify-content: center;">
-                    <span>Technology Stack</span>
-                </div>
-                <h2 class="section-title reveal reveal-delay-1">Built With Precision</h2>
-                <p class="section-subtitle reveal reveal-delay-2" style="margin: 0 auto 20px;">
-                    Our foundation combines cutting-edge web frameworks, scalable cloud architecture, and state-of-the-art machine learning models.
+        <!-- Page-by-Page Directory -->
+        <section class="section">
+            <div class="container">
+                <span class="mono-label">Site Directory</span>
+                <h2 class="heading-lg">Explore Yantrixa Page by Page</h2>
+                <p class="muted-text" style="margin-top: 10px; max-width: 600px;">
+                    Navigate directly to our team background, engineering services, live software platforms, or get in touch.
                 </p>
-            </div>
-            <div class="tech-grid">
-                <div class="tech-card reveal reveal-delay-1">
-                    <span class="tech-icon">🌐</span>
-                    <h4>Modern Web</h4>
-                    <p>React, Next.js, and highly optimized frontend architectures delivering lightning-fast, seamless user experiences.</p>
-                </div>
-                <div class="tech-card reveal reveal-delay-2">
-                    <span class="tech-icon">☁️</span>
-                    <h4>Cloud Native</h4>
-                    <p>We deploy on AWS and Google Cloud, utilizing serverless functions and Kubernetes to ensure perfect scalability.</p>
-                </div>
-                <div class="tech-card reveal reveal-delay-3">
-                    <span class="tech-icon">🧠</span>
-                    <h4>Large Language Models</h4>
-                    <p>Integrating GPT, Claude, and open-source models with RAG pipelines for deeply intelligent business tools.</p>
-                </div>
-                <div class="tech-card reveal reveal-delay-1">
-                    <span class="tech-icon">🐍</span>
-                    <h4>Backend & Data</h4>
-                    <p>Robust Python and Node.js APIs supporting vast databases, real-time sockets, and intensive data processing.</p>
-                </div>
-                <div class="tech-card reveal reveal-delay-2">
-                    <span class="tech-icon">🤖</span>
-                    <h4>Robotics Middleware</h4>
-                    <p>ROS2 protocols bridging our high-end software control centers with localized robotic edge hardware.</p>
-                </div>
-                <div class="tech-card reveal reveal-delay-3">
-                    <span class="tech-icon">🛡️</span>
-                    <h4>Secure Architecture</h4>
-                    <p>End-to-end encryption, strict authentication layers, and rigorous testing for enterprise-grade security.</p>
+
+                <div class="overview-grid">
+                    <a href="about.html" class="overview-card">
+                        <div>
+                            <span class="overview-index">PAGE 02</span>
+                            <h3>About &amp; Team</h3>
+                            <p class="muted-text">Our founding team from Sree Buddha College of Engineering, K-DISC YIP 2026 district win, and industry partners.</p>
+                        </div>
+                        <span class="overview-link">Read about the team →</span>
+                    </a>
+
+                    <a href="services.html" class="overview-card">
+                        <div>
+                            <span class="overview-index">PAGE 03</span>
+                            <h3>Services &amp; Stack</h3>
+                            <p class="muted-text">Website engineering, robotics control, drone autonomy, business analytics, developer tooling, and AI search.</p>
+                        </div>
+                        <span class="overview-link">View capabilities →</span>
+                    </a>
+
+                    <a href="products.html" class="overview-card">
+                        <div>
+                            <span class="overview-index">PAGE 04</span>
+                            <h3>Products &amp; 3D Game</h3>
+                            <p class="muted-text">Try our 3D F1 Racing Simulator, VeyuSearch (Veyu3 model), and CodCraft competitive coding platform.</p>
+                        </div>
+                        <span class="overview-link">Open platforms →</span>
+                    </a>
                 </div>
             </div>
+        </section>
+
+        <!-- Featured 3D Game Highlight -->
+        <section class="section section-border">
+            <div class="container">
+                <span class="mono-label">Featured Interactive Build</span>
+                <div class="game-feature-card" style="background-image: url('assets/f1-sim.jpg'); margin-top: 16px;">
+                    <div class="game-feature-content">
+                        <span class="game-feature-tag">3D Browser Simulation</span>
+                        <h3>Mercedes-AMG F1 3D Racing Simulator</h3>
+                        <p>
+                            Built in-house by Yantrixa — a real-time 3D formula racing simulator running directly in the browser with live gear telemetry, DRS activation, track minimap, and multi-angle camera controls.
+                        </p>
+                        <div class="game-feature-specs">
+                            <span class="spec-pill">3D Web Engine</span>
+                            <span class="spec-pill">Live Telemetry &amp; DRS</span>
+                            <span class="spec-pill">Track Minimap</span>
+                        </div>
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="https://sim-two-ashen.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Play Simulator ↗</a>
+                            <a href="products.html" class="btn btn-secondary">See All Products</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partners -->
+        <section class="section section-border">
+            <div class="container">
+                <span class="mono-label">Client &amp; Service Partners</span>
+                <h2 class="heading-lg">Companies We Work With</h2>
+                <div class="partners-row">
+                    <div class="partner-item">
+                        <div class="partner-logo-box partner-logo-box--light">
+                            <img src="assets/ibees.jpg" alt="iBees Job Consulting & Agency">
+                        </div>
+                        <div class="partner-info">
+                            <h3>iBees</h3>
+                            <p class="muted-text">Job Consulting &amp; Agency</p>
+                        </div>
+                    </div>
+                    <div class="partner-item">
+                        <div class="partner-logo-box partner-logo-box--dark">
+                            <img src="assets/mavenix.jpg" alt="Mavenix Studio">
+                        </div>
+                        <div class="partner-info">
+                            <h3>Mavenix Studio</h3>
+                            <p class="muted-text">Creative Media &amp; Tech Services</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Page Stepper -->
+    <div class="page-pager">
+        <div class="container page-pager-inner">
+            <a href="about.html" class="pager-link pager-link--next">
+                <span class="pager-dir">Next Page →</span>
+                <span class="pager-title">02 / About &amp; Team</span>
+            </a>
         </div>
-    </section>
+    </div>
 
-    <!-- ============= VISION / CTA SECTION ============= -->
-    <section class="section" id="vision">
-        <div class="vision-glow"></div>
-        <div class="container">
-            <div class="vision-wrapper">
-                <div class="section-label reveal" style="justify-content: center;">
-                    <span>Our Vision</span>
-                </div>
-                <h2 class="vision-quote reveal reveal-delay-1">
-                    "To redefine global <span>digital infrastructure</span> — 
-                    engineering software that <span>empowers</span> businesses and 
-                    <span>automates</span> tomorrow."
-                </h2>
-                <p class="section-subtitle reveal reveal-delay-2" style="margin: 0 auto; text-align: center;">
-                    We are building tools that completely revolutionize how enterprises operate, analyze data, and engage with the digital world.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============= CONTACT SECTION ============= -->
-    <section class="section" id="contact">
-        <div class="container">
-            <div class="section-label reveal">Get In Touch</div>
-            <h2 class="section-title reveal reveal-delay-1">Let's Build<br>The Future Together</h2>
-            <p class="section-subtitle reveal reveal-delay-2">
-                Ready to transform your business with exceptional software and AI solutions? Reach out, and let’s discuss your expansion.
-            </p>
-            <div class="contact-grid">
-                <div class="contact-info reveal reveal-delay-2">
-                    <h3>Connect With Yantrixa</h3>
-                    <p>
-                        We're actively seeking partners, mentors, clients, and collaborators. 
-                        Let's explore how we can build something extraordinary.
-                    </p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-item-icon">📧</div>
-                            <a href="mailto:yantrixatech@gmail.com" class="contact-item-text contact-link">yantrixatech@gmail.com</a>
-                        </div>
-
-                        <div class="contact-item">
-                            <div class="contact-item-icon">💬</div>
-                            <a href="https://chat.whatsapp.com/B5cTAt5UG2fD1Rj2gm99oQ?s=cl&p=a&mlu=4" target="_blank" class="contact-item-text contact-link whatsapp-link">Join WhatsApp Group</a>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-item-icon">📍</div>
-                            <span class="contact-item-text">Alappuzha, Kerala, India</span>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-item-icon">🌐</div>
-                            <a href="https://www.yantrixa.in" target="_blank" class="contact-item-text contact-link">www.yantrixa.in</a>
-                        </div>
-                    </div>
-
-                    <!-- Quick Contact Buttons -->
-                    <div class="quick-contact-buttons">
-                        <a href="mailto:yantrixatech@gmail.com" class="quick-btn email-btn">
-                            <span>📧</span> Email Us
-                        </a>
-                        <a href="https://chat.whatsapp.com/B5cTAt5UG2fD1Rj2gm99oQ?s=cl&p=a&mlu=4" target="_blank" class="quick-btn whatsapp-btn" style="flex-grow: 1; justify-content: center;">
-                            <span>💬</span> Join WhatsApp Group
-                        </a>
-                    </div>
-                </div>
-                <form class="contact-form reveal reveal-delay-3" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-                    <!-- Web3Forms Access Key -->
-                    <!-- Make sure to place your real key here so the form sends to your inbox! -->
-                    <input type="hidden" name="access_key" value="ccd1f0ef-c636-4dfd-b2e5-45067c0e8cde">
-                    <input type="hidden" name="subject" value="New Service Inquiry from Yantrixa Website">
-                    <input type="hidden" name="from_name" value="Yantrixa Contact Form">
-                    <input type="checkbox" name="botcheck" style="display: none;">
-
-                    <div class="form-row">
-                        <div class="form-group">
-                            <input type="text" name="name" id="form-name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" name="email" id="form-email" placeholder="Email Address" required>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" name="phone" id="form-phone" placeholder="Phone Number (optional)">
-                    </div>
-                    <div class="form-group">
-                        <select name="service" id="form-service" class="form-select" required>
-                            <option value="" disabled selected>Select Service You're Interested In</option>
-                            <option value="Website Building">💻 Website Building</option>
-                            <option value="Robotics">🤖 Robotics</option>
-                            <option value="Drones">🚁 Drones</option>
-                            <option value="Business Analytic Tools">📊 Business Analytic Tools</option>
-                            <option value="Computer Coding Tools">⚡ Computer Coding Tools</option>
-                            <option value="AI Search Engines">🔍 AI Search Engines</option>
-                            <option value="CodCraft Platform">💻 CodCraft Platform</option>
-                            <option value="General Inquiry">💬 General Inquiry</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <textarea name="message" id="form-message" placeholder="Tell us about your project or inquiry..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn-submit" id="submit-btn" style="width: 100%;">Send Message →</button>
-                    <p class="form-note">We typically respond within 24 hours.</p>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============= FOOTER ============= -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
+            <div class="footer-grid">
                 <div class="footer-brand">
-                    <div class="footer-logo">
+                    <a href="index.html" class="nav-brand">
                         <img src="assets/logo.jpg" alt="Yantrixa">
-                        <span>YANTRIXA</span>
-                    </div>
-                    <p>
-                        Engineering Intelligence. Premium enterprise software, AI solutions, and digital innovation.
-                    </p>
+                        <span class="nav-brand-name">Yantrixa</span>
+                    </a>
+                    <p>Hardware and software engineering startup based in Alappuzha, Kerala.</p>
                 </div>
                 <div class="footer-col">
-                    <h4>Core Services</h4>
-                    <a href="#services">Website Building</a>
-                    <a href="#services">Robotics & Drones</a>
-                    <a href="#services">AI Search Engines</a>
-                    <a href="#services">Business Analytics</a>
+                    <h4>Pages</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About &amp; Team</a>
+                    <a href="services.html">Services &amp; Stack</a>
+                    <a href="products.html">Products &amp; Games</a>
+                    <a href="contact.html">Contact</a>
                 </div>
                 <div class="footer-col">
-                    <h4>Company</h4>
-                    <a href="#about">About Us</a>
-                    <a href="#technology">Technology Stack</a>
-                    <a href="#vision">Our Vision</a>
-                    <a href="#contact">Contact</a>
-                    <a href="#">Workplace Policy</a>
+                    <h4>Platforms</h4>
+                    <a href="https://sim-two-ashen.vercel.app/" target="_blank" rel="noopener noreferrer">3D F1 Simulator</a>
+                    <a href="https://veyusearch.com" target="_blank" rel="noopener noreferrer">VeyuSearch</a>
+                    <a href="https://codcraft.in" target="_blank" rel="noopener noreferrer">CodCraft</a>
                 </div>
-                <div class="footer-col" style="display: flex; flex-direction: column; gap: 15px;">
-                    <h4>Social & Connect</h4>
-                    <a href="https://www.instagram.com/yantrixatech/" target="_blank" style="display: flex; align-items: center; gap: 8px;">
-                        📸 Instagram
-                    </a>
-                    <a href="https://www.linkedin.com/company/yantrixatech/?lipi=urn%3Ali%3Apage%3Ad_flagship3_messaging_conversation_detail%3BWT5m95I%2BRhSRqgF3xt7r2w%3D%3D" target="_blank" style="display: flex; align-items: center; gap: 8px;">
-                        🔗 LinkedIn
-                    </a>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <a href="mailto:yantrixatech@gmail.com">yantrixatech@gmail.com</a>
+                    <a href="https://chat.whatsapp.com/B5cTAt5UG2fD1Rj2gm99oQ?s=cl&p=a&mlu=4" target="_blank" rel="noopener noreferrer">WhatsApp Group</a>
+                    <a href="https://www.instagram.com/yantrixatech/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.linkedin.com/company/yantrixatech/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2026 Yantrixa. All rights reserved. Engineering Intelligence.</p>
+                <span>© 2026 Yantrixa. All rights reserved.</span>
+                <span>Alappuzha, Kerala, India</span>
             </div>
         </div>
     </footer>
