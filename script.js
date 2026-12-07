@@ -92,7 +92,7 @@ if (contactForm) {
         } catch (error) {
             console.error('Form submission error:', error);
             btn.textContent = 'Failed to Send';
-            showToast('Failed to send message. Please try email or WhatsApp instead.', 'error');
+            showToast('Failed to send message. Please try emailing yantrixatech@gmail.com instead.', 'error');
         }
 
         setTimeout(() => {
